@@ -1,0 +1,56 @@
+[2026-02-05 11:45:41] [INFO]: 📧 Email transporter initialized with user: gro...
+[2026-02-05 11:45:52] [INFO]: ✅ MongoDB connected successfully
+[2026-02-05 11:45:52] [INFO]: 🌿 Growlify backend running on http://localhost:5002
+[2026-02-05 11:45:52] [INFO]: MongoDB connected successfully
+[2026-02-05 11:52:30] [INFO]: ✅ Email sent successfully to vijaykasthuri777@gmail.com
+[2026-02-05 11:52:30] [INFO]: [OTP] Sent signup OTP to vijaykasthuri777@gmail.com
+[2026-02-05 11:52:56] [INFO]: [SIGNUP] New user registered: vijaykasthuri777@gmail.com
+[2026-02-05 11:53:06] [INFO]: [LOGIN] User logged in: vijaykasthuri777@gmail.com
+[2026-02-05 11:56:10] [INFO]: [GET PLANTS] Retrieved 0 plants for user 69843740323aa7de8be06c17
+[2026-02-05 11:56:10] [INFO]: [GET PLANTS] Retrieved 0 plants for user 69843740323aa7de8be06c17
+[2026-02-05 12:00:00] [INFO]: [NODE-CRON] Running watering reminder at 12:00 (Outdoor)
+[2026-02-05 12:00:00] [INFO]: [NODE-CRON] Running watering reminder job for location: Outdoor
+[2026-02-05 12:00:00] [WARN]: [SKIP] Missing user data for plant "ds" — userId: 697b32d3147afec71a606839
+[2026-02-05 12:00:00] [WARN]: [SKIP] Missing user data for plant "tOMOTO" — userId: 697b36c1015a4f7a38817d8a
+[2026-02-05 12:00:07] [INFO]: ✅ Email sent successfully to prdharanish88@gmail.com
+[2026-02-05 12:00:07] [INFO]: [EMAIL SENT] to prdharanish88@gmail.com for Tomoto
+[2026-02-05 13:37:53] [INFO]: ✅ Quotation request submitted by vijaykasthuri777@gmail.com for Growlify – Smart Irrigation System (Auto Water)
+[2026-02-05 13:38:29] [INFO]: ✅ Admin login successful
+[2026-02-05 14:01:44] [INFO]: ✅ Quotation approved and PDF sent to vijaykasthuri777@gmail.com
+[2026-02-06 09:10:06] [INFO]: 📧 Email transporter initialized with user: gro...
+[2026-02-06 09:10:06] [INFO]: ✅ MongoDB connected successfully
+[2026-02-06 09:10:06] [INFO]: 🌿 Growlify backend running on http://localhost:5002
+[2026-02-06 09:10:06] [INFO]: MongoDB connected successfully
+[2026-02-06 09:14:43] [INFO]: ✅ Email sent successfully to dinnynavis@gmail.com
+[2026-02-06 09:14:43] [INFO]: [OTP] Sent signup OTP to dinnynavis@gmail.com
+[2026-02-06 09:15:52] [INFO]: [SIGNUP] New user registered: dinnynavis@gmail.com
+[2026-02-06 09:16:02] [INFO]: [LOGIN] User logged in: dinnynavis@gmail.com
+[2026-02-06 09:16:11] [INFO]: [GET PLANTS] Retrieved 0 plants for user 698563f0f726d095409972a3
+[2026-02-06 09:16:11] [INFO]: [GET PLANTS] Retrieved 0 plants for user 698563f0f726d095409972a3
+[2026-02-06 09:28:45] [INFO]: ✅ Admin login successful
+[2026-02-06 09:43:19] [INFO]: 📧 Email transporter initialized with user: gro...
+[2026-02-06 09:43:31] [INFO]: ✅ MongoDB connected successfully
+[2026-02-06 09:43:31] [INFO]: 🌿 Growlify backend running on http://localhost:5002
+[2026-02-06 09:43:31] [INFO]: MongoDB connected successfully
+[2026-02-06 09:43:42] [INFO]: [LOGIN] User logged in: dinnynavis@gmail.com
+[2026-02-06 09:48:44] [INFO]: ✅ Quotation request submitted by dinnynavis@gmail.com for Growlify – Smart Irrigation System (Auto Water)
+[2026-02-06 09:49:14] [INFO]: ✅ Admin login successful
+[2026-02-06 09:53:24] [INFO]: [LOGIN] User logged in: dinnynavis@gmail.com
+[2026-02-06 09:57:09] [INFO]: [GET PLANTS] Retrieved 0 plants for user 698563f0f726d095409972a3
+[2026-02-06 09:57:09] [INFO]: [GET PLANTS] Retrieved 0 plants for user 698563f0f726d095409972a3
+[2026-02-06 10:05:08] [INFO]: [GET PLANTS] Retrieved 0 plants for user 698563f0f726d095409972a3
+[2026-02-06 10:05:08] [INFO]: [GET PLANTS] Retrieved 0 plants for user 698563f0f726d095409972a3
+[2026-02-06 10:05:27] [INFO]: [GET PLANTS] Retrieved 0 plants for user 698563f0f726d095409972a3
+[2026-02-06 10:05:27] [INFO]: [GET PLANTS] Retrieved 0 plants for user 698563f0f726d095409972a3
+[2026-02-06 10:05:55] [INFO]: ✅ Admin login successful
+[2026-02-06 10:07:18] [INFO]: ✅ Admin login successful
+[2026-02-06 11:14:12] [INFO]: ❌ Quotation declined for dinnynavis@gmail.com
+[2026-02-06 11:16:28] [INFO]: ✅ Admin login successful
+[2026-02-06 11:16:51] [INFO]: [LOGIN] User logged in: dinnynavis@gmail.com
+[2026-02-06 11:22:12] [INFO]: [LOGIN] User logged in: prdharanish88@gmail.com
+[2026-02-06 11:29:12] [INFO]: ✅ Quotation request submitted by prdharanish88@gmail.com for Growlify Guardian – Smart Garden Protection (Auto Care)
+[2026-02-06 11:31:33] [INFO]: ✅ Quotation request submitted by prdharanish88@gmail.com for Growlify Guardian – Smart Garden Protection (Auto Care)
+[2026-02-06 11:31:47] [INFO]: ✅ Admin login successful
+[2026-02-06 11:36:54] [INFO]: [LOGIN] User logged in: prdharanish88@gmail.com
+[2026-02-06 14:14:11] [INFO]: [GET PLANTS] Retrieved 1 plants for user 697b522f7ab935fa1f6a7372
+[2026-02-06 14:14:11] [INFO]: [GET PLANTS] Retrieved 1 plants for user 697b522f7ab935fa1f6a7372

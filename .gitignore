@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+**/node_modules/
+venv/
+**/venv/
+env/
+**/env/
+__pycache__/
+**/__pycache__/
+*.pyc
+**/*.pyc
+
+# Environment variables
+.env
+**/.env
+
+# Large files
+*.pt
+**/*.pt
+*.onnx
+**/*.onnx
+
+# IDEs
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
